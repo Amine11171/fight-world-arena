@@ -1,0 +1,13 @@
+front/includes/config.php
+.env
+front/generate-hash.php
+front/mma.sql
+vendor
+composer.json
+tests/
+*.zip
+.DS_Store
+front/a.txt
+front/test_db.php
+front/uploads/
+assets/in
